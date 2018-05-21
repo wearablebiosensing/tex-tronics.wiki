@@ -1,1 +1,1 @@
-Welcome to the tex-tronics wiki!
+Please find your way using the Sidebar on the right!

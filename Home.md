@@ -1,1 +1,11 @@
 Please find your way using the Sidebar on the right!
+
+### Why we do...
+
+With nearly 10 million individuals carrying a diagnosis of Parkinson’s disease across the globe; Kaya aims to design e-textiles that are capable of being incorporated into the treatment plans for at-home therapy. Individuals with Parkinson’s disease experience tremors, rigidity, slowness of movement, and difficulties with walking and driving. Currently, these individuals are required to attend weekly visits to the doctor's office for consistent reassessment regarding the progression of the disease. This allows the provider to observe an exercise regimen involving movements such as finger tapping, hand-flipping, toe-tapping, and foot stomping. The performance of these exercises that assist the attending care team in personalizing the therapy plan. This is especially critical for assisting patients with deep brain stimulation (DBS) implants. Here, neurologists use feedback from this assessment to improve the electrical stimulations needed for the DBS implants. The current screening process leaves the performance evaluation subjective to the doctor watching the individual.
+
+### How we do...
+
+This project handles these aforementioned exercises, via textile sensors, integrated with Bluetooth Low-Energy communication for data recording. These sensors, which are woven into gloves and socks, utilize a patient-friendly companion Android application capable of connecting to a Home Area Network. Once the exercises are completed, the dataset and subsequent scores are sent to any/all applicable subscribers. This subscription model emphasizes an analytical approach to a network of concurrent clinical data. This process simultaneously allows the care team to make data-driven decisions regarding Parkinson’s disease therapies such as DBS.
+
+The Kaya architecture will serve as the base platform that provides the framework for the further development of intelligent algorithms that incorporate various e-textile designs. Moreover, this will involve de-identifying the telemedicine data while ensuring that it will be broadly disseminated to interested parties in an immutable fashion.

@@ -19,3 +19,8 @@
 * Identify the best fabrics for specific use cases while minding manufacturing of the fibers
 * Sewing various patterns by hand and with machine
 * Design patterns for computer-aided sewing
+
+## System Architecture 
+* Orchestration of information flow across the thing to cloud continuum
+* Understanding and disseminating how to use the various currently existing technologies for communication
+* Modeling fabrics for use as electronic textiles
